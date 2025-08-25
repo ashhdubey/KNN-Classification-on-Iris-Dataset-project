@@ -48,3 +48,39 @@ The goal is to classify flowers into two species (**Setosa** and **Versicolor**)
 - Decision Boundary Plot  
 
 ---
+
+## 🚀 How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/KNN-Classification-Iris.git
+   cd KNN-Classification-Iris
+   ```
+2. Open in **Google Colab** or Jupyter Notebook.  
+3. Run all cells from top to bottom.  
+
+---
+
+## 🧠 What is KNN?
+- KNN is a **supervised machine learning algorithm**.  
+- It predicts the label of a new point based on the **majority class of its k nearest neighbors**.  
+- Example: If most of your 5 closest friends are BCA students, chances are you are also BCA 😉.  
+
+---
+
+## 📌 Requirements
+- Python 3.8+
+- NumPy
+- Pandas
+- Matplotlib
+- scikit-learn
+
+Install them using:
+```bash
+pip install numpy pandas matplotlib scikit-learn
+```
+
+---
+
+## ✨ Author
+👤 **Ashish Dubey**  
+📚 Project for learning **KNN Classification** using Python & Scikit-learn  
